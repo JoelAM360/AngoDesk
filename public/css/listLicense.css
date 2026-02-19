@@ -1,0 +1,130 @@
+.filter-bar {
+    background-color: var(--bg-gray);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    box-shadow: var(--box-shadow);
+}
+
+.partner-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.partner-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+.license-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 4px solid #0d6efd;
+    /* Azul para Activo */
+}
+
+.license-card.blocked {
+    border-left-color: #ffc107;
+    /* Amarelo para Bloqueado */
+}
+
+.license-card.expired {
+    border-left-color: #dc3545;
+    /* Vermelho para Expirado */
+}
+
+.logo-circle {
+    width: 60px;
+    height: 60px;
+    background-color: #075e09;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.text-small {
+    font-size: 0.85rem;
+}
+
+.partner-btn {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 15px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.partner-btn:hover {
+    background-color: #0b5ed7;
+}
+
+.status-indicator {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.status-indicator.active {
+    background-color: #28a745;
+    /* Verde para Activo */
+}
+
+.status-indicator.blocked {
+    background-color: #ffc107;
+    /* Amarelo para Bloqueado */
+}
+
+.status-indicator.expired {
+    background-color: #dc3545;
+    /* Vermelho para Expirado */
+}
+
+.status-text {
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.status-text.active {
+    color: #28a745;
+}
+
+.status-text.blocked {
+    color: #ffc107;
+}
+
+.status-text.expired {
+    color: #dc3545;
+}
+
+.filter-button {
+    background-color: transparent;
+    border: 1px solid #dee2e6;
+    color: #212529;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin-right: 8px;
+}
+
+.filter-button.active {
+    background-color: #0d6efd;
+    color: white;
+    border-color: #0d6efd;
+}
+
+.filter-button:hover:not(.active) {
+    background-color: #e9ecef;
+}

@@ -1,0 +1,149 @@
+/* Melhorias para responsividade da sidebar */
+.sidebar {
+    width: 260px;
+    
+    background: linear-gradient(135deg, #6c757d, #0062cc);
+    height: 100vh;
+    /* fixa a altura total */
+    position: fixed;
+    left: 0;
+    top: 0;
+    box-shadow: var(--box-shadow);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+   .logo h4 {
+       background: linear-gradient(135deg, #e8ebee, #868482);
+       -webkit-background-clip: text;
+       -webkit-text-fill-color: transparent;
+       font-weight: 800;
+       letter-spacing: 1.2px;
+       font-family: 'Poppins', sans-serif;
+       margin-left: 1.25rem;
+   }
+
+   .text-link {
+       color: #E0F7FA;
+   }
+
+   .text-link:hover {
+       color: #e0f7fa9a;
+   }
+
+   .sidebar-user {
+       text-align: center;
+       margin-bottom: 1.5rem;
+       padding-bottom: 1.5rem;
+       /* tom mais escuro, harmoniza com #0F2027 */
+       color: #E0F7FA;
+       /* texto claro e legível */
+       font-family: 'Poppins', sans-serif;
+   }
+
+   .logo-circle {
+       width: 65px;
+       height: 65px;
+       background: linear-gradient(135deg, #0FA84E, #075E09);
+       color: #FFFFFF;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       border-radius: 50%;
+       margin: 0 auto 12px auto;
+       font-weight: bold;
+       font-size: 1.3rem;
+       box-shadow: 0 0 8px rgba(15, 168, 78, 0.4);
+       transition: transform 0.3s ease, box-shadow 0.3s ease;
+   }
+
+   .logo-circle:hover {
+       transform: scale(1.05);
+       box-shadow: 0 0 14px rgba(7, 94, 9, 0.6);
+   }
+
+   .sidebar-user h6 {
+       margin: 0;
+       font-weight: 500;
+       color: #EAEAEA;
+   }
+
+   .sidebar-user a {
+       display: inline-block;
+       margin-top: 10px;
+       color: #00BCD4;
+       /* ciano que combina com o fundo escuro */
+       font-size: 0.9rem;
+       text-decoration: none;
+       transition: color 0.3s;
+   }
+
+   .sidebar-user a:hover {
+       color: #00bbd47e;
+   }
+
+   /* Botão de fechar para mobile */
+   .close-sidebar {
+       position: absolute;
+       top: 10px;
+       right: 10px;
+       font-size: 24px;
+       color: var(--text-primary);
+       background: transparent;
+       border: none;
+       cursor: pointer;
+       display: none;
+       z-index: 1210;
+   }
+
+   /* Overlay para quando sidebar está ativa em mobile */
+   .sidebar-overlay {
+       display: none;
+       position: fixed;
+       top: 0;
+       left: 0;
+       right: 0;
+       bottom: 0;
+       background-color: rgba(0, 0, 0, 0.5);
+       z-index: 1150;
+       opacity: 0;
+       transition: opacity 0.3s ease;
+   }
+
+   .sidebar-overlay.active {
+       display: block;
+       opacity: 1;
+   }
+
+   /* Media queries para responsividade */
+   @media (max-width: 992px) {
+       .sidebar {
+           transform: translateX(-100%);
+           width: 280px;
+       }
+
+       .sidebar.show {
+           transform: translateX(0);
+       }
+
+       .close-sidebar {
+           display: block;
+       }
+   }
+
+   @media (max-width: 576px) {
+       .sidebar {
+           width: 85%;
+       }
+   }
+
+   /* Dark mode para sidebar */
+   body.dark-mode .sidebar {
+       background-color: var(--dark-card);
+       color: var(--dark-text);
+   }
+
+   body.dark-mode .close-sidebar {
+       color: var(--dark-text);
+   }

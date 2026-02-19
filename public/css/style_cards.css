@@ -1,0 +1,188 @@
+/* Cards de estatísticas */
+.stats-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.stats-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Ícones translúcidos no canto */
+.stats-card .stats-icon {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.15;
+    font-size: 32px;
+    color: white;
+    z-index: 0;
+}
+
+/* Tipografia */
+.stats-info {
+    position: relative;
+    z-index: 1;
+}
+
+.stats-card h6 {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.stats-card h2 {
+    color: #212529;
+    font-size: 1.9rem;
+    font-weight: 600;
+}
+
+/* Paleta por categoria */
+.stats-card.daily .stats-icon {
+    background-color: #00BCD4;
+    /* Azul ciano */
+}
+
+.stats-card.sales .stats-icon {
+    background-color: #FFD700;
+    /* Dourado */
+}
+
+.stats-card.users .stats-icon {
+    background-color: #0FA84E;
+    /* Verde */
+}
+
+.stats-card.year .stats-icon {
+    background-color: #3F51B5;
+    /* Azul royal */
+}
+
+/* Hover com leve brilho */
+.stats-card.daily:hover .stats-icon {
+    opacity: 0.25;
+}
+
+.stats-card.sales:hover .stats-icon {
+    opacity: 0.25;
+}
+
+.stats-card.users:hover .stats-icon {
+    opacity: 0.25;
+}
+
+.stats-card.year:hover .stats-icon {
+    opacity: 0.25;
+}
+
+
+.stats-progress {
+    margin-top: auto;
+}
+
+.stats-progress .progress {
+    height: 6px;
+    margin-bottom: 5px;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.stats-progress small {
+    color: #6c757d;
+    font-size: 0.75rem;
+}
+
+/* Containers de tabelas e gráficos */
+.table-container,
+.chart-container {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.table-container .table {
+    margin-bottom: 0;
+}
+
+.table-container .table th {
+    border-top: none;
+    font-weight: 600;
+    color: #495057;
+}
+
+.chart-container {
+    min-height: 350px;
+}
+
+.chart-container h5 {
+    color: #495057;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+}
+
+/* Ações rápidas */
+.quick-actions {
+    margin-bottom: 1.5rem;
+}
+
+.quick-actions .btn {
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+}
+
+.card-header {
+    background-color: transparent;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding: 15px 20px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    color: #495057;
+    font-size: 1.1rem;
+}
+
+/* Botões de acção nas tabelas */
+.btn-group .btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+}
+
+/* Responsividade */
+@media (max-width: 767.98px) {
+    .stats-card h2 {
+        font-size: 1.5rem;
+    }
+
+    .chart-container {
+        min-height: 300px;
+    }
+}
